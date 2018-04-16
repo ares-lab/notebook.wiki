@@ -1,6 +1,6 @@
 * **Sputum**: sputum aspirate from patients aliquoted into cryovials for storage
 * **Nasal Swab**: nasal swabs collected from patients; note these samples were not Illumia sequenced
-* **Oral Swab**: oral swabs collected from patients 123
+* **Oral Swab**: oral swabs collected from patients
 * **Stool Swab**: stool swabs collected from patients
 * **Bacterial Culture**: plated bacteria was subcultured from HUP micro lab and then swabbed for storage
 * **Sputum Culture**: sputum aspirate was plated and selected for psuedomonas; plated bacteria was swabbed for storage
