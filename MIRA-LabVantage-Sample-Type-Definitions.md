@@ -4,8 +4,7 @@
 * **Stool Swab**: stool swabs collected from patients
 * **Bacterial Culture**: plated bacteria was subcultured from HUP micro lab and then swabbed for storage
 * **Sputum Culture**: sputum aspirate was plated and selected for psuedomonas; plated bacteria was swabbed for storage
-* **Bacterial Cell Isolate**: plated bacteria was subcultured from HUP micro lab and then colonies were frozen in glycerol stock
-* **Bacterial Cell Isolate w/Sputum Culture Parent**: sputum aspirate was plated and selected for psuedomonas; colonies were frozen in glycerol stock; parent sample barcode can be determined through report function
+* **Bacterial Cell Isolate**: plated bacteria was subcultured and then colonies were frozen in glycerol stock; parent sample type indicates source of culture; if no parent then the source is the HUP micro lab
 * **Inner Cannula**: inner cannula tubes from patients were swabbed and frozen
 * **Enivronmental Swab**: swabs of the external tracheal tubes exposed on patients
 * **Respirator Screen Swab**: swabs of respirator screens in patients room
